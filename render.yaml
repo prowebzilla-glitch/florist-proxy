@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: florist-one-proxy
+    env: node
+    plan: free
+    buildCommand: npm install
+    startCommand: node server.js
+    envVars:
+      - key: API_KEY
+        value: 984591
+      - key: AFFILIATE_ID
+        value: 2026021529
